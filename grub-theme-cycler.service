@@ -1,0 +1,13 @@
+[Unit]
+Description=Cycle GRUB2 Bootloader Aesthetic for Subsequent Boot
+After=local-fs.target
+ConditionPathExists=/boot/grub/grub.cfg
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/grub-theme-cycler.sh
+Nice=19
+IOSchedulingClass=idle
+
+[Install]
+WantedBy=multi-user.target

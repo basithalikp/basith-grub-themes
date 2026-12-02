@@ -1,0 +1,43 @@
+# 01-sovereign-chassis — Obsidian plane with crimson & emerald neural vectors
+
+title-text: ""
+desktop-image: "assets/background.png"
+desktop-color: "#050505"
+terminal-font: "MultiverseMono Regular 16"
+terminal-left: "10%"
+terminal-top: "12%"
+terminal-width: "80%"
+terminal-height: "76%"
+
++ boot_menu {
+    left = 10%
+    top = 20%
+    width = 48%
+    height = 60%
+    item_font = "MultiverseMono Regular 16"
+    item_color = "#A1A1AA"
+    selected_item_font = "MultiverseMono Regular 16"
+    selected_item_color = "#FFFFFF"
+    icon_width = 24
+    icon_height = 24
+    item_icon_space = 12
+    item_height = 36
+    item_padding = 10
+    item_spacing = 6
+    item_pixmap_style = "assets/item_*.png"
+    selected_item_pixmap_style = "assets/select_*.png"
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 10%
+    top = 84%
+    width = 48%
+    height = 14
+    font = "MultiverseMono Regular 16"
+    text_color = "#10B981"
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    bar_style = "assets/progress_bar_*.png"
+    highlight_style = "assets/progress_highlight_*.png"
+}

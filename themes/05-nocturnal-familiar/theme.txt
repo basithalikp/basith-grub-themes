@@ -1,0 +1,43 @@
+# 05-nocturnal-familiar — Matte charcoal with perched feline & amber eye pixels
+
+title-text: ""
+desktop-image: "assets/background.png"
+desktop-color: "#121212"
+terminal-font: "MultiverseMono Regular 16"
+terminal-left: "18%"
+terminal-top: "24%"
+terminal-width: "64%"
+terminal-height: "56%"
+
++ boot_menu {
+    left = 20%
+    top = 28%
+    width = 60%
+    height = 50%
+    item_font = "MultiverseMono Regular 16"
+    item_color = "#A1A1AA"
+    selected_item_font = "MultiverseMono Regular 16"
+    selected_item_color = "#F59E0B"
+    icon_width = 24
+    icon_height = 24
+    item_icon_space = 12
+    item_height = 38
+    item_padding = 10
+    item_spacing = 8
+    item_pixmap_style = "assets/item_*.png"
+    selected_item_pixmap_style = "assets/select_*.png"
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 20%
+    top = 82%
+    width = 60%
+    height = 12
+    font = "MultiverseMono Regular 16"
+    text_color = "#F59E0B"
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    bar_style = "assets/progress_bar_*.png"
+    highlight_style = "assets/progress_highlight_*.png"
+}

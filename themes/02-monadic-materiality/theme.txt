@@ -1,0 +1,43 @@
+# 02-monadic-materiality — Pure OLED #000000 with tonal #141416 container card
+
+title-text: ""
+desktop-image: "assets/background.png"
+desktop-color: "#000000"
+terminal-font: "MultiverseMono Regular 16"
+terminal-left: "18%"
+terminal-top: "18%"
+terminal-width: "64%"
+terminal-height: "64%"
+
++ boot_menu {
+    left = 21%
+    top = 24%
+    width = 58%
+    height = 50%
+    item_font = "MultiverseSans Regular 24"
+    item_color = "#A1A1AA"
+    selected_item_font = "MultiverseSans Regular 24"
+    selected_item_color = "#FFFFFF"
+    icon_width = 28
+    icon_height = 28
+    item_icon_space = 16
+    item_height = 44
+    item_padding = 14
+    item_spacing = 10
+    item_pixmap_style = "assets/item_*.png"
+    selected_item_pixmap_style = "assets/select_*.png"
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 21%
+    top = 78%
+    width = 58%
+    height = 12
+    font = "MultiverseSans Regular 16"
+    text_color = "#A1A1AA"
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    bar_style = "assets/progress_bar_*.png"
+    highlight_style = "assets/progress_highlight_*.png"
+}

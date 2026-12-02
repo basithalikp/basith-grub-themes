@@ -1,0 +1,43 @@
+# 06-brutalist-tungsten — Brushed gunmetal with chamfered steel & metric hashes
+
+title-text: ""
+desktop-image: "assets/background.png"
+desktop-color: "#1C1E21"
+terminal-font: "MultiverseMono Regular 16"
+terminal-left: "10%"
+terminal-top: "14%"
+terminal-width: "80%"
+terminal-height: "72%"
+
++ boot_menu {
+    left = 12%
+    top = 22%
+    width = 76%
+    height = 56%
+    item_font = "MultiverseMono Regular 16"
+    item_color = "#9CA3AF"
+    selected_item_font = "MultiverseMono Regular 16"
+    selected_item_color = "#F97316"
+    icon_width = 24
+    icon_height = 24
+    item_icon_space = 12
+    item_height = 36
+    item_padding = 8
+    item_spacing = 6
+    item_pixmap_style = "assets/item_*.png"
+    selected_item_pixmap_style = "assets/select_*.png"
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 12%
+    top = 83%
+    width = 76%
+    height = 14
+    font = "MultiverseMono Regular 16"
+    text_color = "#F97316"
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    bar_style = "assets/progress_bar_*.png"
+    highlight_style = "assets/progress_highlight_*.png"
+}
